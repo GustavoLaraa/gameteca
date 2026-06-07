@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "Gameteca Microsservicos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "catalogo-service",
+      "item": [
+        { "name": "GET listar jogos", "request": { "method": "GET", "url": "http://localhost:3001/jogos" } },
+        { "name": "GET jogo por ID", "request": { "method": "GET", "url": "http://localhost:3001/jogos/10" } },
+        { "name": "POST cadastrar jogo", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"titulo\": \"Celeste\",\n  \"plataforma\": \"PC\",\n  \"genero\": \"Plataforma\"\n}" }, "url": "http://localhost:3001/jogos" } },
+        { "name": "DELETE remover jogo", "request": { "method": "DELETE", "url": "http://localhost:3001/jogos/13" } }
+      ]
+    },
+    {
+      "name": "usuarios-service",
+      "item": [
+        { "name": "GET listar usuarios", "request": { "method": "GET", "url": "http://localhost:3002/usuarios" } },
+        { "name": "GET usuario por ID", "request": { "method": "GET", "url": "http://localhost:3002/usuarios/1" } },
+        { "name": "POST cadastrar usuario", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"nome\": \"José Victor\",\n  \"email\": \"jose@email.com\"\n}" }, "url": "http://localhost:3002/usuarios" } }
+      ]
+    },
+    {
+      "name": "biblioteca-service",
+      "item": [
+        { "name": "POST adicionar jogo na biblioteca", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"usuarioId\": 1,\n  \"jogoId\": 11\n}" }, "url": "http://localhost:3000/biblioteca" } },
+        { "name": "GET biblioteca do usuario", "request": { "method": "GET", "url": "http://localhost:3000/biblioteca/1" } }
+      ]
+    }
+  ]
+}
